@@ -20,4 +20,4 @@ Ruiting Zhao\*, Alessio Borgi\*, Emanuele Mule\*, Stefano Fiorini, Pietro Lio, M
 
 ## Contact
 
-For questions about the paper, please contact Ruiting Zhao (zrt216921@zjnu.edu.cn), Alessio Borgi (ab3352@cam.ac.uk), or Ming Li (mingli@zjnu.edu.cn).
+For questions about the paper, please contact Ruiting Zhao (zrt216921@zjnu.edu.cn), Alessio Borgi (ab3352@cam.ac.uk), Ming Li (mingli@zjnu.edu.cn).
